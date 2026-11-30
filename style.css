@@ -221,7 +221,7 @@ h1 span {
 }
 
 .circulo:hover .lupa {
-  transform: rotate(-5deg) scale(1.1);
+  transform: rotate(-5deg) scale(2.5);
 }
 
 @keyframes saltito {
